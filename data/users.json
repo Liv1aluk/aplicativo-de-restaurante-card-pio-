@@ -1,0 +1,40 @@
+[
+
+    {
+  
+      "id": "usr001",
+  
+      "username": "aluno",
+  
+      "password": "123",
+  
+      "nomeCompleto": "Aluno Estudioso"
+  
+    },
+  
+    {
+  
+      "id": "usr002",
+  
+      "username": "dev",
+  
+      "password": "abc",
+  
+      "nomeCompleto": "Desenvolvedor Expo"
+  
+    },
+  
+    {
+  
+      "id": "usr003",
+  
+      "username": "test",
+  
+      "password": "xyz",
+  
+      "nomeCompleto": "Testador de App"
+  
+    }
+  
+  ]
+  

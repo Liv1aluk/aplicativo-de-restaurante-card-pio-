@@ -1,0 +1,66 @@
+[
+    {
+      "category": "Entradas",
+      "items": [
+        {
+          "id": "ent001",
+          "name": "Bruschetta Clássica",
+          "description": "Pão italiano tostado com tomate fresco, alho e manjericão.",
+          "price": "R$ 25,00",
+          "image": "../../assets/images/bruschetta.jpg"
+        },
+        {
+          "id": "ent002",
+          "name": "Empada de Frango",
+          "description": "Mini empadinha de frango cremosa.",
+          "price": "R$ 8,00",
+          "image": "../../assets/images/empada.jpg"
+        },
+        {
+          "id": "ent003",
+          "name": "Coxinha de Frango",
+          "description": "Coxinha de frango com catupiry.",
+          "price": "R$ 6,00",
+          "image": "../../assets/images/coxinha.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Pratos Principais",
+      "items": [
+        {
+          "id": "pp001",
+          "name": "Spaghetti Carbonara",
+          "description": "Massa italiana com ovos, queijo pecorino, pancetta e pimenta preta.",
+          "price": "R$ 45,00",
+          "image": "../../assets/images/carbonara.jpg"
+        },
+        {
+          "id": "pp002",
+          "name": "Feijoada Completa",
+          "description": "Tradicional feijoada brasileira com acompanhamentos.",
+          "price": "R$ 55,00",
+          "image": "../../assets/images/feijoada.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Sobremesas",
+      "items": [
+        {
+          "id": "sob001",
+          "name": "Bolo de Chocolate",
+          "description": "Fatia generosa de bolo de chocolate com cobertura.",
+          "price": "R$ 15,00",
+          "image": "../../assets/images/bolo_chocolate.jpg"
+        },
+        {
+          "id": "sob002",
+          "name": "Pudim de Leite",
+          "description": "Pudim de leite condensado clássico.",
+          "price": "R$ 12,00",
+          "image": "../../assets/images/pudim.jpg"
+        }
+      ]
+    }
+  ]
